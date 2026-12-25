@@ -1,0 +1,18 @@
+name: Something is wrong
+description: A wrong date, a widget problem, or anything that does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Say what you saw and what you expected. A screenshot helps.
+    validations: {required: true}
+  - type: input
+    attributes:
+      label: Phone and Android version
+      placeholder: Galaxy S24, Android 16
+  - type: input
+    attributes:
+      label: App version
+      description: It is at the bottom of Settings in the app.
+      placeholder: 1.0.0
