@@ -63,4 +63,5 @@ To make a widget transparent, hold it on your home screen, open its settings and
 
 - **Independent app.** Nepali Gatey is not made by, connected to or approved by the Government of Nepal. Public holidays for 2083 BS follow the [list published by the Ministry of Home Affairs](https://moha.gov.np/en/page/government-and-public-holidays-in-2083). Holidays can change at short notice, so check official notices for important plans.
 - **Privacy.** Dates you type in stay on your phone. About once a week the app downloads the [public holiday list](https://github.com/siriusalt/nepali-calendar-events). Read the [privacy policy](https://siriusalt.github.io/nepali-calendar-events/privacy.html).
-- **Source code.** This page is for downloads and feedback. The app's source code is not public.
+- **Closed source.** This page is for downloads and feedback. The app's source code is not public. See the [licence](LICENSE).
+- **Thanks to** the [open source work](THIRD_PARTY_LICENCES.txt) the app is built with, including [nepali-datetime](https://github.com/amitgaru/nepali-datetime) and [Backdrop](https://github.com/Kyant0/AndroidLiquidGlass).
