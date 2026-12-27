@@ -15,7 +15,7 @@ It's still early days, so if something looks off or could be simpler, [please te
 <p>
 <img src="images/screenshot-1.png" width="32%" alt="Today's Nepali date in large type above the month">
 <img src="images/screenshot-2.png" width="32%" alt="A transparent widget on a home screen">
-<img src="images/screenshot-3.png" width="32%" alt="The small, today, month and upcoming events widgets">
+<img src="images/screenshot-3.png" width="32%" alt="The small, today, slim, month and upcoming events widgets">
 </p>
 
 ## What makes it different
@@ -28,7 +28,8 @@ It's still early days, so if something looks off or could be simpler, [please te
 
 ## What you get
 
-- Four widgets: a small 1×1, today, the full month, and upcoming events
+- Five widgets: a small 1×1, today, a slim 4×1, the full month, and upcoming events
+- Widgets that rearrange themselves as you resize them, from 1×1 up to 4×2
 - Nepali and English dates side by side, from 1975 to 2100 BS
 - Public holidays and festivals, and how many days are left until each
 - A BS and AD converter, your exact age, and the days between two dates
