@@ -1,50 +1,33 @@
-![Nepali Gatey: today's Nepali date, at a glance](images/banner.png)
+![Nepali Gatey — Your Nepali calendar for Android](images/gatey.svg)
 
 # Nepali Gatey
 
-**Today's Nepali date, the moment you look at your phone.**
+I wanted to know what gatey it is today without opening an app full of news, horoscopes and ads. So I made a calendar that puts the Nepali and English dates together, right on your home screen.
 
-Every Nepali calendar app I tried had the same two problems: the widgets weren't great, and there was too much going on. Weather, horoscopes, news. I just wanted to know what gatey it is today.
+**[Download Nepali Gatey for Android](https://github.com/siriusalt/nepali-gatey/releases/latest)** · [See what changed in 1.1.0](https://github.com/siriusalt/nepali-gatey/releases/tag/v1.1.0)
 
-So I made this. It's a simple Nepali calendar for Android, with clean widgets that can sit right on your wallpaper.
+It works offline, needs no account and takes less than 2 MB to download.
 
-### [⬇ Download for Android](https://github.com/siriusalt/nepali-gatey/releases/latest)
+## A quick look
 
-It's still early days, so if something looks off or could be simpler, [please tell me](https://github.com/siriusalt/nepali-gatey/issues/new/choose).
+<img src="images/dark-110.png" width="310" alt="Nepali Gatey 1.1.0 in dark mode showing 15 Poush 2083, the month and upcoming holidays">
 
-<p>
-<img src="images/screenshot-1.png" width="32%" alt="Today's Nepali date in large type above the month">
-<img src="images/screenshot-2.png" width="32%" alt="A transparent widget on a home screen">
-<img src="images/screenshot-3.png" width="32%" alt="The small, today, slim, month and upcoming events widgets">
-</p>
+**Need the date for a form or a message?** Press and hold today’s card. Slide your finger to the format you want and let go to copy it. You can also tap a format. Switch between EN and NP to copy the date in English or Nepali.
 
-## What makes it different
+## Pick a widget
 
-- **The date comes first.** Open the app and there it is. Nothing to scroll past.
-- **One widget instead of two.** The Nepali and English dates sit together, so you don't need a widget for each.
-- **Widgets that blend in.** Go fully transparent so only the text shows, or keep a solid background.
-- **It stays small on purpose.** A calendar, holidays and a date converter. That's about it.
-- **Honest about holidays.** If a date isn't official yet, it says "expected".
+There are six to choose from. Use **Small** for a corner of your screen, **Slim** for a single row or **Today** for a larger date. **Month** shows the whole calendar and **Upcoming** shows what’s coming up next.
 
-## What you get
+**Year in dots** gives each day of the Nepali year a dot. A ring marks today, and the countdown tells you how many days are left. It fits a 4×2 space. Shrink it and it switches to a date widget that fits.
 
-- Five widgets: a small 1×1, today, a slim 4×1, the full month, and upcoming events
-- Widgets that rearrange themselves as you resize them, from 1×1 up to 4×2
-- Nepali and English dates side by side, from 1975 to 2100 BS
-- Public holidays and festivals, and how many days are left until each
-- A BS and AD converter, your exact age, and the days between two dates
-- Dates and festival names in English or Nepali
-- Light, dark and pitch black themes
-- Today's Nepali date in your status bar, if you like
+<img src="images/year-in-dots.svg" width="440" alt="Year in dots preview with 109 days left in 2083 BS">
 
-It works offline, doesn't need an account, and the download is under 2 MB.
+## Inside the app
 
-<p>
-<img src="images/screenshot-4.png" width="24%" alt="Festivals and public holidays">
-<img src="images/screenshot-5.png" width="24%" alt="The calendar in Nepali">
-<img src="images/screenshot-6.png" width="24%" alt="The date converter">
-<img src="images/screenshot-7.png" width="24%" alt="The dark theme">
-</p>
+- See public holidays and festivals for this month and the next.
+- Convert between BS and AD, work out your age or count the days between two dates.
+- Browse 1975–2100 BS. Dates from 2085 BS onward are marked **Estimated**.
+- Follow your phone’s theme or choose light or true black. You can also keep the Nepali date in the status bar.
 
 ## Installing it
 
