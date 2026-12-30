@@ -10,7 +10,11 @@ It works offline, needs no account and takes less than 2 MB to download.
 
 ## A quick look
 
-<img src="images/dark-110.png" width="310" alt="Nepali Gatey 1.1.0 in dark mode showing 15 Poush 2083, the month and upcoming holidays">
+<p>
+<img src="images/light-110.png" width="32%" alt="The calendar in light mode with Nepali and English dates">
+<img src="images/dark-110.png" width="32%" alt="Nepali Gatey 1.1.0 in dark mode showing 15 Poush 2083, the month and upcoming holidays">
+<img src="images/copy-110.png" width="32%" alt="Three ways to copy today's date in Nepali">
+</p>
 
 **Need the date for a form or a message?** Press and hold today’s card. Slide your finger to the format you want and let go to copy it. You can also tap a format. Switch between EN and NP to copy the date in English or Nepali.
 
